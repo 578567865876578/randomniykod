@@ -1,0 +1,111 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				-26,
+				-32
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "down"
+		},
+		{
+			"offsets": [
+				18,
+				43
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "up"
+		},
+		{
+			"offsets": [
+				-11,
+				-32
+			],
+			"loop": true,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "idle"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-24,
+				9
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				121,
+				-21
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "right",
+			"indices": []
+		},
+		{
+			"offsets": [
+				44,
+				36
+			],
+			"loop": true,
+			"fps": 24,
+			"anim": "laughter-loop",
+			"indices": [
+				10,
+				11,
+				12,
+				13,
+				14,
+				15,
+				16,
+				17,
+				18,
+				19
+			],
+			"name": "laughter"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				44,
+				37
+			],
+			"anim": "laughter",
+			"fps": 24,
+			"name": "laughter",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/suicide",
+	"position": [
+		20,
+		30
+	],
+	"healthicon": "suicide",
+	"flip_x": false,
+	"healthbar_colors": [
+		108,
+		108,
+		108
+	],
+	"camera_position": [
+		-160,
+		85
+	],
+	"sing_duration": 4,
+	"scale": 1
+}
